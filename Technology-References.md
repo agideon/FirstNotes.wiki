@@ -15,6 +15,7 @@
 
 ## Products
 ### RoboRIO
+* RIO: Reconfigurable Input/Output
 * Introduction from NI: https://www.youtube.com/watch?v=8j4GSG-iNUU
 * https://forums.ni.com/t5/FIRST-Robotics-Competition/roboRIO-Details-and-Specifications/ta-p/3494658
 * CAN Bus:

@@ -1,9 +1,11 @@
+# General
+* https://wpilib.screenstepslive.com/s/currentCS
 
 # Software
 ## WPILib
 * https://wpilib.screenstepslive.com/s/currentCS/m/java/l/272787-frc-java-wpilib-api-documentation
     * http://first.wpi.edu/FRC/roborio/release/docs/java/
-* Note: Support for "sophisticated devices" has been 
+* Note: Support for "sophisticated devices" has been removed as per https://www.chiefdelphi.com/forums/showthread.php?t=151873
 # Hardware
 ## Communication Buses
 * https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599694-using-the-can-subsystem-with-the-roborio

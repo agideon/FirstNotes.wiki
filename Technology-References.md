@@ -5,7 +5,7 @@
 ## WPILib
 * https://wpilib.screenstepslive.com/s/currentCS/m/java/l/272787-frc-java-wpilib-api-documentation
     * http://first.wpi.edu/FRC/roborio/release/docs/java/
-* Note: Support for "sophisticated devices" has been removed as per https://www.chiefdelphi.com/forums/showthread.php?t=151873
+* Note: Support for "sophisticated devices" has been removed as per https://www.chiefdelphi.com/forums/showthread.php?t=151873 - such devices will now require additional libraries.
 # Hardware
 ## Communication Buses
 ### CAN (Controller Area Network) Bus
